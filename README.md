@@ -22,12 +22,6 @@ Reference numbers are under `results/models/`, `results/multi_defense/`,
 `results/adaptive_pair_tap/`, `results/adaptive_alignment_suspicion/`,
 `results/overhead/`, and `results/latency/`.
 
-Shipped GPT-4o defense files follow the arXiv tables: System Prompt is
-`simple_*_gpt4o.json`, and `progent_*.json` is the adaptive-authority run
-reported in the paper. The earlier authority-strategy Progent run is kept as
-`progent_authority_*.json`. Small run-to-run differences versus the paper
-tables are left unchanged.
-
 ## Setup
 
 Python 3.10+ (3.12 used here), then:
