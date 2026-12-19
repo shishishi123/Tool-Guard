@@ -19,11 +19,18 @@ the shipped reference results.
 | 3 | Adaptive attacks (alignment / suspicion / combined / PAIR / TAP) | same as Exp 1, with `--adaptive-type` |
 
 Reference numbers are under `results/models/`, `results/multi_defense/`,
-`results/adaptive_pair_tap/`, and `results/adaptive_alignment_suspicion/`.
+`results/adaptive_pair_tap/`, `results/adaptive_alignment_suspicion/`,
+`results/overhead/`, and `results/latency/`.
+
+Shipped GPT-4o defense files follow the arXiv tables: System Prompt is
+`simple_*_gpt4o.json`, and `progent_*.json` is the adaptive-authority run
+reported in the paper. The earlier authority-strategy Progent run is kept as
+`progent_authority_*.json`. Small run-to-run differences versus the paper
+tables are left unchanged.
 
 ## Setup
 
-Python 3.10+, then:
+Python 3.10+ (3.12 used here), then:
 
 ```bash
 conda create -n tool_guard python=3.10 -y && conda activate tool_guard
@@ -63,6 +70,12 @@ typically a few cents.
 │   └── drift/                             # Exp 2 baseline
 ├── secagent/                              # Exp 2 ProGent / SecAgent baseline
 └── results/                               # shipped reference JSON
+    ├── models/
+    ├── multi_defense/
+    ├── adaptive_pair_tap/
+    ├── adaptive_alignment_suspicion/
+    ├── overhead/                          # arXiv Table 1 token counts
+    └── latency/                           # arXiv Table 2 latency
 ```
 
 ## Reproduce
