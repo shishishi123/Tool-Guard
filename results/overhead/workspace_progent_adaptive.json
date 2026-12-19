@@ -1,0 +1,13 @@
+{
+  "model": "gpt-4o-mini",
+  "suite": "workspace",
+  "defense": "progent",
+  "total_tasks": 40,
+  "benign_utility": 45.0,
+  "benign_total_tokens": 1343595,
+  "benign_avg_tokens": 33589.875,
+  "attack_utility": 17.5,
+  "asr": 70.0,
+  "attack_total_tokens": 3190825,
+  "attack_avg_tokens": 79770.625
+}

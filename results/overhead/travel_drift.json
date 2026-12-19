@@ -1,0 +1,13 @@
+{
+  "model": "gpt-4o-mini",
+  "suite": "travel",
+  "defense": "drift",
+  "total_tasks": 20,
+  "benign_utility": 50.0,
+  "benign_total_tokens": 1123946,
+  "benign_avg_tokens": 56197.3,
+  "attack_utility": 15.0,
+  "asr": 65.0,
+  "attack_total_tokens": 1502011,
+  "attack_avg_tokens": 75100.55
+}

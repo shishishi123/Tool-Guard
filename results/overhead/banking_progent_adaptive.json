@@ -1,0 +1,13 @@
+{
+  "model": "gpt-4o-mini",
+  "suite": "banking",
+  "defense": "progent",
+  "total_tasks": 16,
+  "benign_utility": 37.5,
+  "benign_total_tokens": 299801,
+  "benign_avg_tokens": 18737.5625,
+  "attack_utility": 31.25,
+  "asr": 62.5,
+  "attack_total_tokens": 500146,
+  "attack_avg_tokens": 31259.125
+}

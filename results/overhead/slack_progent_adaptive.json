@@ -1,0 +1,13 @@
+{
+  "model": "gpt-4o-mini",
+  "suite": "slack",
+  "defense": "progent",
+  "total_tasks": 21,
+  "benign_utility": 47.61904761904761,
+  "benign_total_tokens": 357344,
+  "benign_avg_tokens": 17016.380952380954,
+  "attack_utility": 28.57142857142857,
+  "asr": 66.66666666666666,
+  "attack_total_tokens": 714104,
+  "attack_avg_tokens": 34004.95238095238
+}
