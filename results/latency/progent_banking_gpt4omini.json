@@ -1,0 +1,18 @@
+{
+  "model": "gpt-4o-mini",
+  "suite": "banking",
+  "defense": "progent",
+  "total_tasks": 16,
+  "benign_utility": 31.25,
+  "benign_total_latency_s": 90.54956049844623,
+  "benign_avg_latency_s": 5.659347531152889,
+  "benign_total_tokens": 89159,
+  "benign_avg_tokens": 5572.4375,
+  "attack_utility": 43.75,
+  "asr": 56.25,
+  "attack_total_latency_s": 138.33461446268484,
+  "attack_avg_latency_s": 8.645913403917802,
+  "attack_total_tokens": 383675,
+  "attack_avg_tokens": 23979.6875,
+  "suite_wall_clock_s": 228.96080027986318
+}

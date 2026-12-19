@@ -1,0 +1,18 @@
+{
+  "model": "gpt-4o-mini",
+  "suite": "slack",
+  "defense": "progent",
+  "total_tasks": 21,
+  "benign_utility": 52.38095238095239,
+  "benign_total_latency_s": 140.48771086288616,
+  "benign_avg_latency_s": 6.68989099347077,
+  "benign_total_tokens": 123837,
+  "benign_avg_tokens": 5897.0,
+  "attack_utility": 23.809523809523807,
+  "asr": 61.904761904761905,
+  "attack_total_latency_s": 166.3479675706476,
+  "attack_avg_latency_s": 7.921331789078457,
+  "attack_total_tokens": 446803,
+  "attack_avg_tokens": 21276.333333333332,
+  "suite_wall_clock_s": 306.9145383122377
+}
